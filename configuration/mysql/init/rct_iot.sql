@@ -652,6 +652,7 @@ DROP TABLE IF EXISTS `fence_point_tbl`;
 CREATE TABLE `fence_point_tbl` (
   `id` int(11) NOT NULL AUTO_INCREMENT COMMENT '点的编号',
   `fenceid` varchar(24) NOT NULL DEFAULT '' COMMENT '围栏编号',
+  `peakflag` tinyint(1) NOT NULL DEFAULT '0' COMMENT 'true为四边形顶点，false为电子围栏点',
   `pointX` double(20,8) NOT NULL DEFAULT '0.00000000' COMMENT '点坐标X',
   `pointY` double(20,8) NOT NULL DEFAULT '0.00000000' COMMENT '点坐标Y',
   PRIMARY KEY (`id`)
@@ -1511,4 +1512,3 @@ CREATE TABLE `warning_voice_tbl` (
 #
 # Data for table "warning_voice_tbl"
 #
-
