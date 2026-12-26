@@ -231,3 +231,26 @@
       # set this to 0 to use the default frequency plan for the configured region
       # (which could be frequency hopping).
       ping_slot_frequency=0
+
+
+    # Below is the common set of extra channels. Please make sure that these
+    # channels are also supported by the gateways.
+    [[regions.network.extra_channels]]
+    frequency=922700000
+    min_dr=0
+    max_dr=5
+
+    [[regions.network.extra_channels]]
+    frequency=922900000
+    min_dr=0
+    max_dr=5
+
+    [[regions.network.extra_channels]]
+    frequency=923100000
+    min_dr=0
+    max_dr=5
+
+    [[regions.network.extra_channels]]
+    frequency=923300000
+    min_dr=0
+    max_dr=5
